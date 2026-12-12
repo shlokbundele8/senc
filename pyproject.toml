@@ -1,0 +1,70 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "senc"
+version = "1.0.0"
+description = "Password based file encryption with Argon2id and AES-256-GCM. Simple, strong and quantum resistant."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+    { name = "Shlok", email = "resonance@nirvanatechnologies.in" },
+    { name = "Resonance", email = "resonance@nirvanatechnologies.in" },
+]
+maintainers = [
+    { name = "Resonance", email = "resonance@nirvanatechnologies.in" },
+]
+keywords = [
+    "encryption",
+    "decryption",
+    "file-encryption",
+    "argon2",
+    "argon2id",
+    "aes",
+    "aes-gcm",
+    "password",
+    "post-quantum",
+    "cryptography",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Intended Audience :: End Users/Desktop",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Security :: Cryptography",
+    "Topic :: Utilities",
+    "Typing :: Typed",
+]
+dependencies = [
+    "cryptography>=46.0",
+    "argon2-cffi>=21.3",
+]
+
+[project.urls]
+Homepage = "https://github.com/shlokbundele8/senc"
+Documentation = "https://github.com/shlokbundele8/senc#readme"
+Source = "https://github.com/shlokbundele8/senc"
+Issues = "https://github.com/shlokbundele8/senc/issues"
+
+[project.scripts]
+senc = "senc.cli:main"
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "build", "twine"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
