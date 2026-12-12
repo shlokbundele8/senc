@@ -13,6 +13,13 @@ jobs:
       matrix:
         os: [ubuntu-latest, macos-latest, windows-latest]
         python: ["3.9", "3.11", "3.13"]
+        exclude:
+          # ubuntu-latest is Ubuntu 26.04, which no longer offers Python 3.9
+          - os: ubuntu-latest
+            python: "3.9"
+        include:
+          - os: ubuntu-22.04
+            python: "3.9"
 
     steps:
       - uses: actions/checkout@v4
