@@ -27,7 +27,7 @@ from .core import (
 )
 from .keys import generate_password, strength_bits
 
-__version__ = "1.0.0"
+__version__ = "0.1.0"
 __author__ = "Shlok and Resonance"
 __email__ = "resonance@nirvanatechnologies.in"
 __license__ = "MIT"
